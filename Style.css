@@ -1,0 +1,60 @@
+﻿body {
+    background-color: lavenderblush;
+    color:darkslategray;
+    font-family:Arial;
+    font-size:18px;
+    line-height:1.5;
+    text-align:right;
+    direction:rtl;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    background-color:lavender;
+    color:indigo;
+    text-align:center;
+    padding:20px;
+    font-size:32px;
+}
+
+h2{
+    background-color:thistle;
+    color:darkslateblue;
+    padding:12px;
+    margin-top:25px;
+    font-size:26px;
+}
+
+h3{
+    color:mediumvioletred;
+    font-size:22px; 
+}
+
+p{
+    font-size:18px;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background-color:white;
+    margin:20px;
+}
+
+th{
+    background-color:lightpink;
+    color:darkslateblue;
+    padding:12px;
+}
+
+td{
+    background-color:lavender;
+    padding:10px;
+    text-align:center;
+}
